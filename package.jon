@@ -1,0 +1,9 @@
+{
+  "name": "jenkins-demo",
+  "version": "1.0.0",
+  "description": "Simple Jenkins CI/CD project",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  }
+}
